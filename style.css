@@ -1,0 +1,178 @@
+/* Reset + font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+/* Page background */
+body {
+    background: radial-gradient(circle at top, #1f2937, #020617);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #e5e7eb;
+}
+
+/* Card container */
+.card {
+    background: #0f172a;
+    padding: 24px;
+    border-radius: 16px;
+    width: 380px;
+}
+
+/* Titles */
+.card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.card-subtitle {
+    font-size: 0.9rem;
+    color: #9ca3af;
+    margin-bottom: 16px;
+}
+
+/* Label text */
+.field-label {
+    font-size: 0.8rem;
+    color: #9ca3af;
+    margin-bottom: 6px;
+}
+
+/* Password + generate button layout */
+.password-row {
+    display: flex;
+    gap: 8px;
+}
+
+/* Input container */
+.password-input-wrapper {
+    flex: 1;
+    position: relative;
+}
+
+/* Input styling */
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #4b5563;
+    background: #020617;
+    color: white;
+}
+
+/* Show/hide password button */
+#toggleVisibility {
+    position: absolute;
+    right: 8px;
+    top: 7px;
+    background: none;
+    border: none;
+    color: #9ca3af;
+    cursor: pointer;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.btn-ghost {
+    border: 1px solid #4b5563;
+    background: transparent;
+    color: #9ca3af;
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+
+/* Strength meter bar */
+.strength-meter {
+    margin-top: 12px;
+    height: 8px;
+    background: #1f2937;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Fill inside strength meter */
+#strengthFill {
+    height: 100%;
+    width: 0%;
+    background: red;
+    transition: width 0.3s ease;
+}
+
+/* Requirements list */
+.req-item {
+    color: #9ca3af;
+    margin: 4px 0;
+}
+
+.req-item.ok {
+    color: #4ade80;
+}
+
+/* Slider row + controls */
+.controls-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+/* Checkboxes layout */
+.checkboxes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 10px;
+    gap: 4px;
+}
+
+/* Entropy row styling */
+.entropy-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin: 6px 0 10px;
+    font-size: 0.8rem;
+}
+
+#entropyText {
+    color: #e5e7eb;
+    font-weight: 500;
+}
+
+/* Analysis section */
+.analysis {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid #1f2937;
+}
+
+#analysisList {
+    margin-top: 6px;
+    padding-left: 16px;
+    font-size: 0.78rem;
+    color: #9ca3af;
+}
+
+#analysisList li {
+    margin-bottom: 4px;
+}
+
+/* Make warnings stand out a bit when we add more later if you want */
+#analysisList li.negative {
+    color: #f97373;
+}
+
+#analysisList li.positive {
+    color: #4ade80;
+}

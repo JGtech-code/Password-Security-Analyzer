@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker & Generator</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Container holding the entire tool -->
+    <div class="card">
+
+        <!-- Header section -->
+        <div class="card-header">
+            <div class="card-title">Password Strength Checker</div>
+            <div class="card-subtitle">Type or generate a password to analyze it.</div>
+        </div>
+
+        <!-- Password input field -->
+        <label class="field-label">Password</label>
+        <div class="password-row">
+            <div class="password-input-wrapper">
+                <input type="password" id="password" autocomplete="off">
+
+                <!-- Button to toggle password visibility -->
+                <button id="toggleVisibility" type="button">Show</button>
+            </div>
+
+            <!-- Button to generate a random password -->
+            <button class="btn-primary" id="generateBtn" type="button">Generate</button>
+        </div>
+
+        <!-- Strength bar (visual meter) -->
+        <div class="strength-meter">
+            <div id="strengthFill"></div>
+        </div>
+
+        <!-- Label + numeric score -->
+        <div class="strength-label-row">
+            <span id="strengthLabel">Strength: –</span>
+            <span id="strengthScore">Score: 0 / 100</span>
+        </div>
+
+        <!-- Entropy display -->
+        <div class="entropy-row">
+            <span class="field-label">Estimated entropy:</span>
+            <span id="entropyText">–</span>
+        </div>
+
+
+        <!-- List of requirements -->
+        <div class="requirements">
+            <div class="req-item" id="reqLength">• At least 12 characters</div>
+            <div class="req-item" id="reqLower">• Lowercase letter</div>
+            <div class="req-item" id="reqUpper">• Uppercase letter</div>
+            <div class="req-item" id="reqNumber">• Number</div>
+            <div class="req-item" id="reqSymbol">• Symbol</div>
+            <div class="req-item" id="reqNoCommon">• Not a common password</div>
+        </div>
+
+        <!-- Explanation panel: why this password is rated this way -->
+        <div class="analysis">
+            <span class="field-label">Why this password is rated this way</span>
+             <ul id="analysisList"></ul>
+        </div>
+
+
+        <!-- Settings and copy button -->
+        <div class="controls-row">
+            <div class="slider-group">
+                <span class="field-label">Length: <span id="lengthValue">16</span></span>
+                <input type="range" id="lengthSlider" min="8" max="40" value="16">
+            </div>
+
+            <!-- Copies password to clipboard -->
+            <button class="btn-ghost" id="copyBtn">Copy</button>
+        </div>
+
+        <!-- Checkboxes for character types -->
+        <div class="checkboxes">
+            <label><input type="checkbox" id="includeLower" checked> Lowercase</label>
+            <label><input type="checkbox" id="includeUpper" checked> Uppercase</label>
+            <label><input type="checkbox" id="includeNumbers" checked> Numbers</label>
+            <label><input type="checkbox" id="includeSymbols" checked> Symbols</label>
+        </div>
+
+        <!-- Copy confirmation message -->
+        <div id="copyMsg"></div>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
