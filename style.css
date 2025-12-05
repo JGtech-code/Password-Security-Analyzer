@@ -176,3 +176,12 @@ input[type="text"] {
 #analysisList li.positive {
     color: #4ade80;
 }
+
+.signature {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.75rem;
+    color: #6b7280;
+    opacity: 0.8;
+}
+
